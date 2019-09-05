@@ -17,7 +17,7 @@ currently available paper bag manufacturing unit. The project followed two appro
 designing of setup was done considering into account its practicality of performing operations
 2) Secondary Approach: Secondary approach involved fabricating the designed setup. Complete Fabrication of project was done
 according to the operations. Each processes had certain mechanisms which followed certain sequence and transferred the
-product to next process of work. [2]
+product to next process of work. 
 
 
 

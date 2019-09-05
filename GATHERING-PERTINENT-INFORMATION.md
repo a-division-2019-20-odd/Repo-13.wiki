@@ -26,13 +26,13 @@ product to next process of work.
 
 ## Why should paper bags must be used ? Its Advantages and solution to arising problems
 
-_Fine Quality_: The foremost benefit of manufacturing paper bag from the automatic machine is the finest quality one can achieve throughout the process of production. When we make paper bags from traditional methods, the quality of the product doesn't remain same throughout the process of production.
+Fine Quality: The foremost benefit of manufacturing paper bag from the automatic machine is the finest quality one can achieve throughout the process of production. When we make paper bags from traditional methods, the quality of the product doesn't remain same throughout the process of production.
 
-_Saves Expenses On Labor_: The introduction of an automatic machine for manufacturing process cut down the need for labor in the paper industry. A person is required to change the roll of paper only and collect the finished product after the completion of the production process. This saves unnecessary expenses on labor and you can invest in machines and land instead of labor.
+Saves Expenses On Labor: The introduction of an automatic machine for manufacturing process cut down the need for labor in the paper industry. A person is required to change the roll of paper only and collect the finished product after the completion of the production process. This saves unnecessary expenses on labor and you can invest in machines and land instead of labor.
 
-_Streamline Production Level_: The quality and fast production are two key factors of any production process and the automatic machine for the purpose of the production satisfy both of these factors while streamlining the level of production. It literally saves time in terms of money and maximizes your production level when it is compared to the handcrafted methods.
+Streamline Production Level: The quality and fast production are two key factors of any production process and the automatic machine for the purpose of the production satisfy both of these factors while streamlining the level of production. It literally saves time in terms of money and maximizes your production level when it is compared to the handcrafted methods.
 
-_Saves Manpower_: The automatic machine saves the working capacity of a person and helps to maximize the production level. Both the man and machine have the different working capacity. A machine can work more effectively than a person and require fewer work breaks than a man. You can have a good level of production with the machine. A machine can multiply your production level within the same time.
+Saves Manpower: The automatic machine saves the working capacity of a person and helps to maximize the production level. Both the man and machine have the different working capacity. A machine can work more effectively than a person and require fewer work breaks than a man. You can have a good level of production with the machine. A machine can multiply your production level within the same time.
 
 
 

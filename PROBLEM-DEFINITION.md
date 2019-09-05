@@ -35,3 +35,64 @@
 |                                |              |
 |                                |              |
 |                                |              |
+
+
+## Identify client's objectives
+### step 1: Prepare a list of design objectives
+|SL.NO| OBJECTIVES |
+|-----|------------|
+|     |            |
+|     |            |
+|     |            |
+|     |            |
+
+
+##  1.2 Prioritize the identified design objectives
+### Pair-wise comparison chart
+
+|OBJECTIVIES|        |         |         |        | total |
+|-----------|--------|---------|---------|--------|-------|
+|           |        |         |         |        |       |
+|           |        |         |         |        |       |
+|           |        |         |         |        |       |
+|           |        |         |         |        |       |
+
+
+### Rank the objectives in order of decreasing value of importance and the list is
+1.
+2.
+3.
+4.
+  
+###  Problem definition version1.1
+
+
+
+
+
+
+
+### 1.3 Identify constraints
+1.
+2.
+3.
+
+### Problem definition version 1.2
+
+
+
+
+
+
+### 1.3 Establish fuctions
+1.
+2.
+3.
+
+### Problem definition version 1.3
+
+
+
+
+
+

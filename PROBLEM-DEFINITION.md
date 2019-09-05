@@ -7,3 +7,7 @@
        Unnati koppikar
 ## 3. Users    ;
        Costumers 
+
+
+| questions such as | | Answer | | objective | |function | | constraint |
+|___________________| |________| |___________| |_________| |____________|

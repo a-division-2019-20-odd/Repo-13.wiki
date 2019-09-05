@@ -2,6 +2,7 @@ Components: These are the elements or parts needed to make a machine. Frame. Pul
 
 Frames: The frame is the main supporting structure upon which other components of this system were mounted. 
 
+
 Pulley: It is a wheel ora axle or shaft that is designed to support movement and change of direction of a taut cable rope or belt along it’s circumference.
 
 

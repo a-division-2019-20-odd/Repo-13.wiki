@@ -9,5 +9,4 @@
        Costumers 
 
 
-| questions such as | | Answer | | objective | |function | | constraint |
-|------------------ | |------- | |---------- | |---------| |------------| 
+

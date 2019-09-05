@@ -3,7 +3,7 @@
        Abhishek
        Karthik
        Imran
-## 2. Clients  ;
+## 2. Client   ;
        Unnati koppikar
 ## 3. Users    ;
        Costumers 

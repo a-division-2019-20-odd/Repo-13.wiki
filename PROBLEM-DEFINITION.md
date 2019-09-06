@@ -30,10 +30,10 @@
 
 |OBSERVATIONS AND FROM LIT.SURVEY| REQUIREMENTS |
 |--------------------------------|--------------|
-|                                |              |
-|                                |              |
-|                                |              |
-|                                |              |
+|machine should make bags fastly                                 |3 bags per 1.5 min              |
+|bag should with stand small amount of weight                                 |which means 50g of weight and 10cm*10cm size of bag               |
+|they want it to be placed on table                                 |then it should be table mounted              |
+|they need prototype machine which should cost less                                   | rupees 2500           |
 |                                |              |
 
 

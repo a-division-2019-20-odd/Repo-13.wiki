@@ -23,8 +23,8 @@
 |8. Weather the sheets must be stored in the form of roller or on plane belt ?            | roller        |  yes         |    -----   |  ----   |
 |9. What must be the sticking material?              | fevicol    |   -----         |  -----        |      yes      |
 |10. How much weight should the bag withstand?             | 50g      |   -----         |    -----      |  yes   | 
-|11. Should the machine wall mounted or portable             | wall monuted      |  yes   | ----    | ----           | 
-|12. should the machine be eco-friendly?                  |  yes      |  yes            |          |            |                
+|11. Should the machine table mounted or portable             | table monuted      |  yes   | ----    | ----           | 
+|12. should the machine be user-friendly?                  |  yes      |  yes            |          |            |                
 
 ## Obtain the information through basic survey and customers interaction and arrive at requirements
 
@@ -50,22 +50,22 @@
 ##  1.2 Prioritize the identified design objectives
 ### Pair-wise comparison chart
 
-|OBJECTIVIES|Automatic        |Good quality         |Wall mounted         |Eco-friendly        | total |
+|OBJECTIVIES|Automatic        |Good quality         |table mounted         |user-friendly        | total |
 |-----------|--------|---------|---------|--------|-------|
-|Automatic           |----        |         |         |        |       |
-|Good quality           |        |         |         |        |       |
-|Wall mounted           |        |         |         |        |       |
-|Eco-friendly           |        |         |         |        |       |
+|Automatic           |----        |1         |  1       |  1      |    3   |
+|Good quality           | 0       |   ----      |1         |  1      | 2      |
+|table mounted           | 0       |  0       |  ----       | 0      |  -     |
+|user friendly           |  0      | 0        |  1       |    ----    |  1     |
 
 
 ### Rank the objectives in order of decreasing value of importance and the list is
-1.
-2.
-3.
-4.
+1. Automatic
+2. Good quality
+3. User friendly
+4. Tabel mounted
   
 ###  Problem definition version1.1
-
+  We want a paper bag machine which should be automatic and of good quality, it should also be user friendly and table mounted. 
 
 
 

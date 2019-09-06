@@ -15,7 +15,9 @@ Paper folders: These are the components or parts which are helpful to fold the p
 Conveyour belt: It transports products from one place to other either in a straight direction or through directional change and elevation. The purpose of belt is to provide controlled movement of the product. 
 ![](https://i.ebayimg.com/images/g/gnUAAOSwhQhY4aPp/s-l300.jpg).
 
-Gluer Machine: It is a machine in which it fixes the one part of paper to another part of the paper using glue automatically using systematically. 
+Gluer Machine: It is a machine in which it fixes the one part of paper to another part of the paper using glue automatically using systematically.
+ 
+![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSP-VCW53oE6EBg3GNLReH5lG7Deup1Td8e9_qUN6WUmOXKbyMO)
 
 Cutting Machine: A paper cutter also known as paper trimmer is designed to cut a large set of paper sheets of once with a straight edge.
 ![](https://sc02.alicdn.com/kf/HTB1tIqmSFXXXXaeaXXXq6xXFXXXx/QZYK1620D-8-Paper-Cutting-Machine-paper-cutter.jpg_350x350.jpg)

@@ -23,8 +23,8 @@
 |8. Weather the sheets must be stored in the form of roller or on plane belt ?            | roller        |  yes         |    -----   |  ----   |
 |9. What must be the sticking material?              | fevicol    |   -----         |  -----        |      yes      |
 |10. How much weight should the bag withstand?             | 50g      |   -----         |    -----      |  yes   | 
-|11. Folding of papers should be automatic or manual?             | automatic      |  ----    | yes     | ----           | 
-                
+|11. Should the machine wall mounted or portable             | wall monuted      |  yes   | ----    | ----           | 
+|12. should the machine be eco-friendly?                  |  yes      |  yes            |          |            |                
 
 ## Obtain the information through basic survey and customers interaction and arrive at requirements
 

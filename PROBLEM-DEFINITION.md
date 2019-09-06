@@ -73,13 +73,13 @@
 
 
 ### 1.3 Identify constraints
-1.
-2.
-3.
+1. Less than 2500
+2. Paper size 10*10
+3. 3 bages in 1.5 mins
 
 ### Problem definition version 1.2
-
-
+ 
+We want a machine which should cost less than 2500 and accept the paper of size 10*10 then it should be able to produce 3 bags in 1.5 mins 
 
 
 

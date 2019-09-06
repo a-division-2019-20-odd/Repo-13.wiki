@@ -41,21 +41,21 @@
 ### step 1: Prepare a list of design objectives
 |SL.NO| OBJECTIVES |
 |-----|------------|
-|     |            |
-|     |            |
-|     |            |
-|     |            |
+|1.     | automatic           |
+|2.    | good quality            |
+|3.     | wall mounted           |
+|4.     | eco-friendly           |
 
 
 ##  1.2 Prioritize the identified design objectives
 ### Pair-wise comparison chart
 
-|OBJECTIVIES|        |         |         |        | total |
+|OBJECTIVIES|Automatic        |Good quality         |Wall mounted         |Eco-friendly        | total |
 |-----------|--------|---------|---------|--------|-------|
-|           |        |         |         |        |       |
-|           |        |         |         |        |       |
-|           |        |         |         |        |       |
-|           |        |         |         |        |       |
+|Automatic           |----        |         |         |        |       |
+|Good quality           |        |         |         |        |       |
+|Wall mounted           |        |         |         |        |       |
+|Eco-friendly           |        |         |         |        |       |
 
 
 ### Rank the objectives in order of decreasing value of importance and the list is

@@ -1,0 +1,5 @@
+- Referred by Encyclopedia of packing technology by Yam K L, written in 2009.
+- Patent US9355,on March 6,2013
+- Charles Stilwell .Ohio History Central,on 10-06-2015
+- MOMA |Margaret E.Knight and Charles B,Stilwell.Flat-bottomed Paper Bag.1870-1880
+- 

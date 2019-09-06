@@ -8,11 +8,13 @@ Pulley: It is a wheel ora axle or shaft that is designed to support movement and
 ![.](https://theepicenter.com/media/catalog/product/cache/1/image/500x/040ec09b1e35df139433887a97daa66f/4/-/4-pulley-lg_5.jpg)
 
 Paper folders: These are the components or parts which are helpful to fold the paper according to the size that we adjust.
+
 ![](https://mk0twofold54jxerkh69.kinstacdn.com/wp-content/uploads/2018/01/paper-folder-TFf-40-500-500-300x300.jpg)
 
 
 Conveyour belt: It transports products from one place to other either in a straight direction or through directional change and elevation. The purpose of belt is to provide controlled movement of the product. 
-![](https://i.ebayimg.com/images/g/gnUAAOSwhQhY4aPp/s-l300.jpg)
+![](https://i.ebayimg.com/images/g/gnUAAOSwhQhY4aPp/s-l300.jpg).
+
 Gluer Machine: It is a machine in which it fixes the one part of paper to another part of the paper using glue automatically using systematically. 
 
 Cutting Machine: A paper cutter also known as paper trimmer is designed to cut a large set of paper sheets of once with a straight edge.

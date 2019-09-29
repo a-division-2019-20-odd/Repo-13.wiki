@@ -29,16 +29,33 @@
 |- score        |             |             |             |             |
 | Total         |             |             |             |             |        
 
-The best concept selected is;
+## The best concept selected is;
 
-Justifications:
+## Justifications:
 
-|Design idea no.|Objective|Score given|Justification|   
-|---------------|---------|-----------|-------------|
-                |         |           |             |
-                |         |           |             |
-                |         |           |             |
-|               |         |           |             |
-                |         |           |             |
-                |         |           |             |
-                |         |           |             |
+### Design idea no.1
+
+|Objective|Score given|Justification|   
+|---------|-----------|-------------|
+|Semi-automatic         |           |             |
+|Durable        |           |             |
+|User friendly         |           |             |
+|Table mounted         |           |             |
+
+### Design idea no.2
+
+|Objective|Score given|Justification|
+|---------|-----------|-------------|
+|semi-automatic         |           |             |
+|Durable         |           |             |
+|User friendly         |           |             |
+|Table mounted          |           |            |
+
+### Design idea no.3
+
+|Objective|Score given|Justification|
+|---------|-----------|-------------|
+|semi-automatic         |           |             |
+|Durable         |           |             |
+|User friendly                  |           |             |
+|Table mounted         |           |             |

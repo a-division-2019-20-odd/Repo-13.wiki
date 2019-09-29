@@ -46,7 +46,7 @@
 
 |Objective|Score given|Justification|
 |---------|-----------|-------------|
-|semi-automatic         |           |             |
+|Semi-automatic         |           |             |
 |Durable         |           |             |
 |User friendly         |           |             |
 |Table mounted          |           |            |
@@ -55,7 +55,16 @@
 
 |Objective|Score given|Justification|
 |---------|-----------|-------------|
-|semi-automatic         |           |             |
+|Semi-automatic         |           |             |
 |Durable         |           |             |
 |User friendly                  |           |             |
+|Table mounted         |           |             |
+
+Design idea no.4
+
+|Objective|Score given|justification|
+|---------|-----------|-------------|
+|Semi-automatic         |           |             |
+|Durable          |           |             |
+|User friendly         |           |             |
 |Table mounted         |           |             |

@@ -27,4 +27,18 @@
 |Table mounted          |             |             |             |             |
 |+ score          |             |             |             |             |
 |- score        |             |             |             |             |
-| Total         |             |             |             |             |           
+| Total         |             |             |             |             |        
+
+The best concept selected is;
+
+Justifications:
+
+|Design idea no.|Objective|Score given|Justification|   
+|---------------|---------|-----------|-------------|
+                |         |           |             |
+                |         |           |             |
+                |         |           |             |
+|               |         |           |             |
+                |         |           |             |
+                |         |           |             |
+                |         |           |             |

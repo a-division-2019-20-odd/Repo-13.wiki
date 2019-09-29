@@ -60,7 +60,7 @@
 |User friendly                  |           |             |
 |Table mounted         |           |             |
 
-Design idea no.4
+### Design idea no.4
 
 |Objective|Score given|justification|
 |---------|-----------|-------------|

@@ -43,7 +43,7 @@
 
 | FUNCTION | COMPONENT HIERARCHY |
 |----------|---------------------|
-| Draw Paper Section | stand to hold paper roll or paper sheets           |
-| Cutting Section |cutter     |
-| Glue Section |storing of glue,or holding of fevistick & sticking material  |
-| Folding Section | wooden planks,ply wood   | 
+| Draw Paper  | stand to hold paper, paper roll or paper sheets, dc moter           |
+| Cutting Section |cutter/blade ,ir sensor, dc motor     |
+| Glue Section |storing of glue/gluestick holder & glue, ir sensor, dc motor |
+| Folding Section | wooden planks, ir sensor | 

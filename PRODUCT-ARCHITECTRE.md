@@ -37,3 +37,13 @@
 | Material |  |
 | Data | |
 | Spatial | |
+
+
+# FUNCTION TREE V/S COMPONENT HIERARCHY
+
+| FUNCTION | COMPONENT HIERARCHY |
+|----------|---------------------|
+| Draw Paper Section |            |
+| Cutting Section |     |
+| Glue Section |  |
+| Folding Section |    | 
